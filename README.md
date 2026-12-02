@@ -300,6 +300,8 @@ python tests/smoke_live.py
 
 <p align="center"><b>微信 · QQ</b></p>
 
+<p align="center"><b>官方网站：<a href="https://www.atick.shop">www.atick.shop</a></b></p>
+
 ---
 
 ## 致谢
